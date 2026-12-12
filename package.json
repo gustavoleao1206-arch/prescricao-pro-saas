@@ -67,7 +67,7 @@
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "autoprefixer": "^10.4.20",
-    "eslint": "^8.57.1",
+    "eslint": "^10.17.0",
     "eslint-config-next": "^15.5.28",
     "js-yaml": "^4.3.0",
     "postcss": "^8.4.47",
